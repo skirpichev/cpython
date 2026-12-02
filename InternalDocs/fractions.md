@@ -374,7 +374,7 @@ Consider fractions $a/b$ and $c/d$.
 
 ## Addition/subtraction
 
-Let $g = \gcd(b, d)$.  Then\
+Let $g = \gcd(b, d)$.  Then
 $$\frac{a}{b} \pm \frac{c}{d} = \frac{a d \pm b c}{b d}
 =\frac{a \left(d/g\right) \pm c \left(b/g\right)}{\left(b d\right)/g}
 =\frac{p}{q}$$
@@ -385,7 +385,7 @@ $p$, $b/g$, $d/g$ are pairwise coprime.
 Indeed, $b/g$ and $d/g$ share no common factors (they were
 removed) and $b$ is coprime with $a$ (since input fractions are
 in lowest terms), hence $b/g$ and $a$ are coprime.  By symmetry,
-$d/g$ and $c$ are coprime too.  Then\
+$d/g$ and $c$ are coprime too.  Then
 $$\gcd\left(p, b/g\right)
 =\gcd\left(a \left(d/g\right) \pm c \left(b/g\right), b/g\right)
 =\gcd\left(a \left(d/g\right), b/g\right) = 1$$
