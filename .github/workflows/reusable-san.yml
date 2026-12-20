@@ -89,7 +89,7 @@ jobs:
         # _remote_debugging links to libzstd directly, but we unpoision the memory.
         {
           echo '*disabled*'
-          echo '_bz2 _ctypes _curses _curses_panel _dbm _decimal _gdbm _hashlib'
+          echo '_bz2 _ctypes _curses _curses_panel _dbm _gdbm _hashlib'
           echo '_lzma _sqlite3 _ssl _tkinter _uuid _zstd readline zlib'
         } > Modules/Setup.local
       env:
